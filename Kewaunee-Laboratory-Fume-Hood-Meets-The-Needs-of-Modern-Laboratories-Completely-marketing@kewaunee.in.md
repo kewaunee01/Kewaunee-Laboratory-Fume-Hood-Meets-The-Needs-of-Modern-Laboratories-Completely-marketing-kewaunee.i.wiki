@@ -1,0 +1,13 @@
+Indeed, the laboratory fume hoods are the most common local exhaust ventilation systems most often used in laboratories, and it proves as the primary method to control inhalation exposures to hazardous substancesWhen used properly, fume hoods offer a significant degree of protection for the user. 
+
+Laboratory fume hoods are one of the most reliable engineering controls in the laboratory. The [Laboratory fume hood](https://www.kewaunee.in/laboratory-fume-hood.php) from Kewaunee protects lab users by containing vapors, dust, and gases generated within the hood. Fume hoods remove the fumes as air flows into the hood and then out via the laboratory exhaust system. Kewaunee offers fume hoods enhanced with the Venturi containment technology. Kewaunee fume hoods manufactured in India and USA are what the modern laboratories require.
+
+Kewaunee has served over 5,000 customers globally by setting up modern and safe laboratories. Their customers trust them for their technological innovation to build labs of the future. One of the many happy clients at Kewaunee says, “Installation was completed in 20 days, including fume hood, blowers, and granite tops on tables. The final finishing of the laboratory is very good”
+
+Kewaunee assures that their fume hoods are designed and tested to meet ASHRAE 110-2016 and EN-14175-3 standards. Undoubtedly Venturi fume hoods are the safest and the most energy efficient model on the market today. With fume hoods from Kewaunee, you are certain of user-friendly features accommodated in your fume hoods that take care of the needs of new generation scientists. The rigid frame construction assures solid installation, low vibration, and sound levels.
+
+The team at Kewaunee understands the limitations, the maintenance techniques, and the overall design of the fume hood which ensures your safety while using hazardous materials. The purpose of a fume hood to prevent the release of hazardous substances into the general laboratory space by controlling and then exhausting hazardous and/or odorous chemicals is fulfilled by Kewaunee fume hoods. In the event of an accidental spill, the fume hood will contain the spilled chemicals and exhaust the fumes away from the user and laboratory zone. 
+
+About Kewaunee:
+
+https://www.kewaunee.in/ is a leading fume hood manufacturer in India and USA. Kewaunee as the most respected fume hood brand offers a wide choice of pre-designed models to choose from or customized to the needs of a modern laboratory. Kewaunee combines manufacturing and infrastructure expertise with industry 4.0 technologies to deliver next-generation laboratories to their clients. Presently Kewaunee is proud to be a de facto choice for complete turnkey laboratory solutions.
